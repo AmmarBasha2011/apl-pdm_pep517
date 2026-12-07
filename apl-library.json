@@ -1,0 +1,20 @@
+{
+  "name": "pdm_pep517",
+  "package": "pdm-pep517",
+  "version": "1.0.0",
+  "title": "مكتبة pdm_pep517 — مكتبة pdm للغة APL للغة APL",
+  "description": "مكتبة pdm للغة APL. كلمات عربية للغة APL تلف حزمة pdm.",
+  "entry": "pdm_pep517_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pdm-pep517"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pdm_pep517"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pdm_pep517"
+}
